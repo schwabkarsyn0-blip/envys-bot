@@ -1,8 +1,8 @@
 export const shopItems = [
     {
-        id: 'extra_work',
-        name: 'Extra Work Shift',
-        price: 5000,
+        id: 'vip and custom role',
+        name: 'vip an custom role',
+        price: 900,
         description: 'Allows 1 extra use of the `/work` command.',
         type: 'consumable',
         maxQuantity: 5,
@@ -14,19 +14,19 @@ cooldown: 86400000,
         }
     },
     {
-        id: 'bank_upgrade_1',
-        name: 'Bank Upgrade I',
-        price: 15000,
+        id: 'gp tool an bfx tool',
+        name: 'gp tool an bfx tool',
+        price: 750,
         description: 'Increases bank capacity and allows more funds to be deposited.',
         type: 'upgrade',
         maxLevel: 5,
         effect: {
-            type: 'bank_capacity',
+            type: 'gp tool',
             multiplier: 1.5
         }
     },
     {
-        id: 'diamond_pickaxe',
+        id: '14server boost',
         name: '14 server boost',
         price: 1500,
         description: 'Increases yield from `/mine`',
@@ -38,11 +38,11 @@ cooldown: 86400000,
         }
     },
     {
-        id: 'premium_role',
-        name: 'Premium Server Role',
-        price: 15000,
+        id: 'paid promo',
+        name: 'paid promo',
+        price: 500,
         description: 'A special role granting a fancy color and a 10% daily bonus.',
-        type: 'role',
+        type: 'promo',
 roleId: null,
         effect: {
             type: 'daily_bonus',
